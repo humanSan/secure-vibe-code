@@ -10,7 +10,7 @@ Run `train_dpo_gemma.py` or `train_sft_gemma.py` to fine-tune. When fine-tuning 
 
 Fine-tuned weights can also be found:
 
-- Gemma 4 SFT: 
+- Gemma 4 SFT: https://cometmail-my.sharepoint.com/:u:/g/personal/axd210123_utdallas_edu/IQCgYR9yq3ksS5LGFR6N2SzfAaqw4QjJHhkM-UtaFiibG8U?e=N25sdl
 - Gemma 4 DPO: https://cometmail-my.sharepoint.com/:u:/g/personal/axd210123_utdallas_edu/IQBqICh_3oMwRK47STXLh8yPAWW_vwUw1mp9nluBOAz_I60?e=grPNIF
 
 ## To Serve Models with Ollama and Run Benchmarks
